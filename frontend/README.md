@@ -1,16 +1,95 @@
-# React + Vite
+# JARVIS E-Commerce 🛒
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack e-commerce web application built using React, Spring Boot, and MySQL.
 
-Currently, two official plugins are available:
+## 🚀 Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Frontend
 
-## React Compiler
+* React
+* Vite
+* JavaScript
+* Tailwind CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Backend
 
-## Expanding the ESLint configuration
+* Java
+* Spring Boot
+* Spring Data JPA
+* REST API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Database
+
+* MySQL
+
+## ✨ Features
+
+* Product listing
+* Product search
+* Category filtering
+* Product details
+* Wishlist
+* Shopping cart
+* Quantity management
+* Checkout
+* Payment method selection
+* Email validation
+* Phone number validation
+* Order placement
+* Order management
+* MySQL database integration
+
+## 🔗 Application Flow
+
+React Frontend → Spring Boot REST API → MySQL Database
+
+## 📁 Project Structure
+
+```text
+jarvis-ecommerce/
+│
+├── frontend/
+│   └── React + Vite
+│
+├── ecommerce-backend/
+│   └── Spring Boot
+│
+└── README.md
+```
+
+## ▶️ How to Run
+
+### Backend
+
+```bash
+cd ecommerce-backend
+mvn spring-boot:run
+```
+
+Backend:
+
+```text
+http://localhost:8080
+```
+
+### Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend:
+
+```text
+http://localhost:5173
+```
+
+## 👨‍💻 Developer
+
+**Irfan Ahamed**
+
+## 📌 Project
+
+**JARVIS E-Commerce — Full-Stack E-Commerce Application**
