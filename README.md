@@ -2,7 +2,7 @@
 
 A full-stack e-commerce web application built using React, Spring Boot, and MySQL.
 
-## 🚀 Technologies Used
+##  Technologies Used
 
 ### Frontend
 
@@ -39,11 +39,11 @@ A full-stack e-commerce web application built using React, Spring Boot, and MySQ
 * Order management
 * MySQL database integration
 
-## 🔗 Application Flow
+##  Application Flow
 
 React Frontend → Spring Boot REST API → MySQL Database
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 jarvis-ecommerce/
@@ -57,7 +57,7 @@ jarvis-ecommerce/
 └── README.md
 ```
 
-## ▶️ How to Run
+##  How to Run
 
 ### Backend
 
