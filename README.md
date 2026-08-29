@@ -1,4 +1,4 @@
-# JARVIS E-Commerce 🛒
+# JARVIS E-Commerce 
 
 A full-stack e-commerce web application built using React, Spring Boot, and MySQL.
 
@@ -22,7 +22,7 @@ A full-stack e-commerce web application built using React, Spring Boot, and MySQ
 
 * MySQL
 
-## ✨ Features
+##  Features
 
 * Product listing
 * Product search
